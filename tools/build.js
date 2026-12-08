@@ -174,8 +174,8 @@ ${ORDER.map(k => `          <li><a href="${href(k)}"${page === k ? ' aria-curren
     yt: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l6 3-6 3z" fill="currentColor" stroke="none"/></svg>',
     sp: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M7 9.5c3.5-1 7-1 10 .7M7.5 13c3-.8 6-.8 8.5.5M8 16.3c2.3-.6 4.7-.6 6.7.5"/></svg>'
   };
-  const follow = (cls) => `<div class="follow ${cls || ''}">
-  <span class="eyebrow">Follow me</span>
+  const follow = (cls, label) => `<div class="follow ${cls || ''}">
+  <span class="eyebrow">${label || 'Follow me'}</span>
   <div class="actions">
     <a class="btn sm" href="${L.ig}" ${ext}>${ICO.ig}Instagram</a>
     <a class="btn sm" href="${L.yt}" ${ext}>${ICO.yt}YouTube</a>
@@ -184,7 +184,7 @@ ${ORDER.map(k => `          <li><a href="${href(k)}"${page === k ? ' aria-curren
 </div>`;
 
   const quote = () => `<blockquote class="pin compact tilt-l" style="margin:0">
-  <p class="pull">${T('«Va in una direzione opposta a quella del mercato, ma funziona alla grande. Il live è un punto di forza ancora più grande.»', '"It goes the opposite way to the market, and it works brilliantly. The live show is an even bigger strength."')}</p>
+  <p class="quote-text">${T('«Va in una direzione opposta a quella del mercato, ma funziona alla grande. Il live è un punto di forza ancora più grande.»', '"It goes the opposite way to the market, and it works brilliantly. The live show is an even bigger strength."')}</p>
   <p class="pull-by">${T('Feedback da SONDA · Centro Musica Modena, 2026', 'Feedback from SONDA · Centro Musica Modena, 2026')}</p>
 </blockquote>`;
 
@@ -208,7 +208,7 @@ ${ORDER.map(k => `          <li><a href="${href(k)}"${page === k ? ' aria-curren
       </div>
       ${follow()}
     </div>
-    <div class="hero-media">${ph(archive(117), T('Video live a Spazio Astra, 30 secondi, in loop e senza audio', 'Live video at Spazio Astra, 30 seconds, looping and muted'), 'r34')}</div>
+    <div class="hero-media"><div class="short"><iframe src="https://www.youtube-nocookie.com/embed/ktEUS94eDc0?autoplay=1&mute=1&loop=1&playlist=ktEUS94eDc0&playsinline=1&rel=0" title="${T('Mocked Monkey dal vivo a Spazio Astra', 'Mocked Monkey live at Spazio Astra')}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div></div>
   </div>
 </section>
 
@@ -362,9 +362,9 @@ ${zig('rust')}
   </div>
 </section>
 
-<div class="band-rust center">
+<div class="band-rust center soft">
   <div class="wrap">
-    <h2 class="big one-line">${T('Vuoi Mocked Monkey sul tuo palco?', 'Want Mocked Monkey on your stage?')}</h2>
+    <h2 class="big">${T('Vuoi Mocked Monkey sul tuo palco?', 'Want Mocked Monkey on your stage?')}</h2>
     <p style="margin:20px auto 0; max-width:56ch">${T('Dal contest alla serata intera: il set si adatta alla tua programmazione e al tuo palco, anche il più piccolo.', 'From a contest slot to a full evening: the set fits your line-up and your stage, even the smallest one.')}</p>
     <div class="actions" style="justify-content:center"><a class="btn" href="${hrefTo('booking')}">Booking &amp; Press &rarr;</a></div>
   </div>
@@ -507,25 +507,22 @@ ${zig('sage')}
 
   pages.listening = () => `<main id="main">
 
-<section class="hero" style="padding-bottom:56px">
-  <div class="wrap" style="text-align:center">
-    <span class="eyebrow">#listeningisloving · ${T('Il manifesto', 'The manifesto')}</span>
-  </div>
-</section>
-<div class="band-rust" style="margin-top:-56px">
+<div class="band-rust manifesto">
   <div class="wrap">
-    <h1 class="big" style="font-size:clamp(2rem,5vw,3.8rem)">${T('In un mondo pieno di rumore, scegliere di ascoltare è un atto d\'amore.', 'In a world full of noise, choosing to listen is an act of love.')}</h1>
+    <span class="eyebrow">${T('Il manifesto', 'The manifesto')}</span>
+    <p class="big">${T('In un mondo pieno di rumore, scegliere di ascoltare è un atto d\'amore.', 'In a world full of noise, choosing to listen is an act of love.')}</p>
+    <h1 class="hashtag">#listeningisloving</h1>
   </div>
 </div>
 
 <section>
-  <div class="wrap grid-2" style="align-items:start">
-    <ul style="list-style:none; margin:0; padding:0; display:grid; gap:18px">
-${T(['Chi si ferma per strada non paga un biglietto: sceglie di ascoltare.', 'Ascoltiamo gli altri. E anche noi stessi.', 'Scappare non è la soluzione. Ascoltarsi sì.', 'L\'ascolto è l\'unico modo per cambiare davvero.'],
-   ['Whoever stops on the street doesn\'t pay for a ticket: they choose to listen.', 'We listen to others. And to ourselves, too.', 'Running away is not the answer. Listening to yourself is.', 'Listening is the only way to truly change.']).map(l => `      <li class="line-s">${l}</li>`).join('\n')}
-    </ul>
-    <blockquote class="pin compact tilt-r" style="margin:0">
-      <p class="pull">${T('«Credo davvero che l\'ascolto, verso gli altri e verso sé stessi, sia un atto d\'amore. A me ha salvato.»', '"I truly believe that listening, to others and to yourself, is an act of love. It saved me."')}</p>
+  <div class="wrap statements">
+    <p class="st-big">${T('Ascoltiamo gli altri. E anche noi stessi.', 'We listen to others. And to ourselves, too.')}</p>
+    <p class="st-small">${T('Chi si ferma per strada non paga un biglietto: sceglie di ascoltare.', 'Whoever stops on the street doesn\'t pay for a ticket: they choose to listen.')}</p>
+    <p class="st-big">${T('Scappare non è la soluzione. Ascoltarsi sì.', 'Running away is not the answer. Listening to yourself is.')}</p>
+    <p class="st-small">${T('L\'ascolto è l\'unico modo per cambiare davvero.', 'Listening is the only way to truly change.')}</p>
+    <blockquote class="pin compact" style="margin:44px auto 0">
+      <p class="quote-text">${T('«Credo davvero che l\'ascolto, verso gli altri e verso sé stessi, sia un atto d\'amore. A me ha salvato.»', '"I truly believe that listening, to others and to yourself, is an act of love. It saved me."')}</p>
       <p class="pull-by">Alessandro Falchi</p>
     </blockquote>
   </div>
@@ -542,6 +539,7 @@ ${zig('sage')}
       <p>${T('Mocked Monkey è il progetto di Alessandro Falchi, cantautore nato a Foligno e cresciuto, musicalmente, tra le strade e i palchi di Bologna. Dopo anni di collaborazioni, studio e sperimentazione, nel 2025 pubblica Marasma, un concept album sulla fuga e sull\'ascolto.', 'Mocked Monkey is the project of Alessandro Falchi, a songwriter born in Foligno who grew up, musically, between the streets and stages of Bologna. After years of collaborations, study and experimentation, in 2025 he released Marasma, a concept album about escape and listening.')}</p>
       <p>${T('Sul palco è da solo, con chitarra, voce, kazoo e gli strumenti dell\'officina, qui sotto.', 'On stage he\'s alone, with guitar, voice, kazoo and the instruments from the workshop below.')}</p>
       <p>${T('Durante i live qualcosa si rompe quasi sempre: una corda, un cavo, un pezzo dell\'officina. Fa parte dello spettacolo. Le canzoni, invece, sono serie: parlano di fuga, di rumore e di quanto sia difficile ascoltarsi.', 'Something almost always breaks during a show: a string, a cable, a piece of the workshop. It\'s part of the act. The songs, on the other hand, are serious: they\'re about escape, noise, and how hard it is to listen to yourself.')}</p>
+      ${follow('', T('Follow me on', 'Follow me on'))}
       <dl class="facts">
         <div><dt>${T('Da', 'From')}</dt><dd>Foligno/Bologna</dd></div>
         <div><dt>${T('Formazione', 'Line-up')}</dt><dd>One man band</dd></div>
