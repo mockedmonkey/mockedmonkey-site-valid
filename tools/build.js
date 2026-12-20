@@ -270,13 +270,16 @@ ${zig('rust')}
     <h2>${T('Quando quello che cerchi non esiste', 'When what you\'re looking for doesn\'t exist')}</h2>
     <p class="lead">${T('Ogni oggetto è qui per un motivo: il suono che cercavo, in commercio, non c\'era. Così me lo sono costruito.', 'Every object is here for a reason: the sound I was looking for didn\'t exist in any shop. So I built it.')}</p>
     <div class="grid-4" style="margin-top:34px">
-      <div class="card">${ph(archive(137), T('Wii Balance Board aperta, vista dall\'alto', 'Wii Balance Board opened up, seen from above'))}
+      <div class="card">${car([
+        ['wii-1', T('Il logo Wii in rilievo sulla scocca della Balance Board', 'The embossed Wii logo on the Balance Board shell')],
+        ['wii-2', T('Il bordo della pedana con un jack, un pulsante rosso e un LED blu', 'The edge of the board with a jack, a red button and a blue LED')],
+        ['wii-3', T('Le due uscite jack sul bordo della pedana', 'The two jack outputs on the edge of the board')]])}
         <h3>${T('Era una pedana', 'Was a balance board')}</h3><p class="dim">Wii Balance Board &rarr; ${T('cassa', 'kick drum')}</p></div>
-      <div class="card">${ph(TAG_SHOT, T('Kazoo-synth in primo piano mentre lo suona', 'Kazoo-synth close-up while he plays it'))}
+      <div class="card">${car([['kazoo', T('Il kazoo montato su un porta-armonica, con microfono e cavo jack', 'The kazoo mounted on a harmonica holder, with a microphone and a jack cable')]])}
         <h3>${T('Era un giocattolo', 'Was a toy')}</h3><p class="dim">Kazoo &rarr; synth</p></div>
-      <div class="card">${ph(archive(143), T('La pedaliera con il mixer interno', 'The pedalboard with the built-in mixer'))}
+      <div class="card">${car([['mixer', T('Il mixer Gigmix 4-1 Max con le uscite XLR left e right', 'The Gigmix 4-1 Max mixer with its left and right XLR outputs')]])}
         <h3>${T('Left / Right al fonico', 'Left / Right to the desk')}</h3><p class="dim">${T('Pedaliera', 'Pedalboard')} &rarr; mixer</p></div>
-      <div class="card">${ph(TAG_SHOT, T('Game Boy Camera, un dettaglio per il teaser', 'Game Boy Camera, a detail for the teaser'))}
+      <div class="card">${car([['gameboy-camera', T('La Game Boy Camera collegata a un portatile che mostra la schermata iniziale', 'The Game Boy Camera connected to a laptop showing its start screen')]])}
         <h3>${T('Era un gioco', 'Was a game')}</h3><p class="dim">Game Boy Camera &rarr; ${T('cinepresa', 'film camera')}</p></div>
     </div>
     <div class="actions"><a class="btn" href="${hrefTo('listening', '#officina')}">${T('Entra nell\'officina', 'Step into the workshop')} &rarr;</a></div>
