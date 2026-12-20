@@ -421,7 +421,7 @@ ${zig('rust')}
         <a class="btn" href="${L.spArtist}" ${ext}>${T('Segui su Spotify', 'Follow on Spotify')} &rarr;</a>
       </div>
     </div>
-    <img class="photo" style="aspect-ratio:1/1" src="${up}assets/images/work-in-progress.png" alt="${T('Cono stradale in pixel art con la scritta Work in progress', 'Pixel-art traffic cone with the words Work in progress')}" loading="lazy">
+    <div class="short"><iframe src="https://www.youtube-nocookie.com/embed/f_TfG1P40fk?rel=0&playsinline=1" title="${T('Indizio per il prossimo brano', 'A clue for the next song')}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
   </div>
 </section>
 
