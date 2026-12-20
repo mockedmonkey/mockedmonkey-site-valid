@@ -643,8 +643,8 @@ ${zig('sage')}
       </ul>
     </div>
     <div>
-      <span class="eyebrow">${T('Il live in 60-90 secondi', 'The show in 60-90 seconds')}</span>
-      ${ph(archive(117), T('Fotogramma del video 117 con pulsante play, in attesa del montaggio da 60-90 secondi', 'Frame from video 117 with a play button, until the 60-90 second edit is ready'), 'r169')}
+      <span class="eyebrow">${T('Il live', 'The show')}</span>
+      <img class="photo r169" src="${up}assets/images/live-chitarra-armonica.jpg" alt="${T('Mocked Monkey dal vivo, seduto con la chitarra resofonica e l\'armonica nel porta-armonica', 'Mocked Monkey live, seated with a resonator guitar and a harmonica in its holder')}">
     </div>
   </div>
 </section>
