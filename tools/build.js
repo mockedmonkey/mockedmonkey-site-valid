@@ -140,6 +140,7 @@ ${page === 'home' ? jsonld() : ''}
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="${T('Apri il menu', 'Open the menu')}"><span></span></button>
       <nav class="main-nav" id="main-nav" aria-label="${T('Principale', 'Main')}">
         <ul>
+          <li><a href="./"${page === 'home' ? ' aria-current="page"' : ''}>Home</a></li>
 ${ORDER.map(k => `          <li><a href="${href(k)}"${page === k ? ' aria-current="page"' : ''}>${navLabels[k]}</a></li>`).join('\n')}
           <li class="lang" aria-label="${T('Lingua', 'Language')}">${lang === 'it'
             ? `<span class="on">IT</span><span class="sep">/</span><a href="${switchHref(page)}" hreflang="en" lang="en" data-lang-switch="en">EN</a>`
