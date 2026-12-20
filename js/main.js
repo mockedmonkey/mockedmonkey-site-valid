@@ -77,6 +77,21 @@
       });
     });
 
+    // Photo carousels (scroll-snap, arrows move one slide)
+    document.querySelectorAll('[data-carousel]').forEach(function (c) {
+      var track = c.querySelector('.track');
+      var count = c.querySelector('.c-count');
+      var n = track.children.length;
+      function sync() {
+        if (count) count.textContent = (Math.round(track.scrollLeft / track.clientWidth) + 1) + ' / ' + n;
+      }
+      track.addEventListener('scroll', sync, { passive: true });
+      var prev = c.querySelector('.c-prev');
+      var next = c.querySelector('.c-next');
+      if (prev) prev.addEventListener('click', function () { track.scrollBy({ left: -track.clientWidth, behavior: 'smooth' }); });
+      if (next) next.addEventListener('click', function () { track.scrollBy({ left: track.clientWidth, behavior: 'smooth' }); });
+    });
+
     // Calendar data: next-date bar, home teaser, live calendar, past shows
     var jsonUrl = document.body.getAttribute('data-events');
     if (jsonUrl) {

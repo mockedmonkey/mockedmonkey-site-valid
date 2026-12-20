@@ -25,6 +25,7 @@ const L = {
   rockit: 'https://www.rockit.it/recensione/72748/mocked-monkey-marasma',
   debaser: 'https://www.debaser.it/mocked-monkey/marasma/recensione',
   epk: 'https://drive.google.com/file/d/1LFBLlU2d_HuoLvXdtn8orJiCqk-r1r_D/view?usp=share_link',
+  rider: 'https://drive.google.com/file/d/1aopRN9oKOd74pV_LtKzJ8RifsddJmhnz/view?usp=share_link',
   email: 'mockedmonkey@proton.me',
   tel: '+393926205914',
   telShow: '+39 392 620 5914'
@@ -188,6 +189,12 @@ ${ORDER.map(k => `          <li><a href="${href(k)}"${page === k ? ' aria-curren
   <p class="pull-by">${T('Feedback da SONDA · Centro Musica Modena, 2026', 'Feedback from SONDA · Centro Musica Modena, 2026')}</p>
 </blockquote>`;
 
+  const car = (imgs) => `<div class="media carousel" data-carousel>
+          <div class="track">${imgs.map(([f, alt]) => `<img src="${up}assets/images/workshop/${f}.jpg" alt="${esc(alt)}" loading="lazy">`).join('')}</div>${imgs.length > 1 ? `
+          <button type="button" class="c-btn c-prev" aria-label="${T('Foto precedente', 'Previous photo')}">&lsaquo;</button>
+          <button type="button" class="c-btn c-next" aria-label="${T('Foto successiva', 'Next photo')}">&rsaquo;</button>
+          <span class="c-count" aria-hidden="true">1 / ${imgs.length}</span>` : ''}
+        </div>`;
   const yt = (id, title) => `<div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/${id}?rel=0" title="${esc(title)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
 
   // ------------------------------------------------------------ pages
@@ -233,7 +240,7 @@ ${zig('sage')}
       <article class="card">
         <h3>${T('Indizio per il prossimo brano', 'A clue for the next song')}</h3>
         <span class="eyebrow">${T('Nuovo singolo · In lavorazione', 'New single · In the making')}</span>
-        <div class="media"><img src="${up}assets/images/work-in-progress.png" alt="${T('Cono stradale in pixel art con la scritta Work in progress', 'Pixel-art traffic cone with the words Work in progress')}" loading="lazy"></div>
+        <div class="media"><iframe src="https://www.youtube-nocookie.com/embed/f_TfG1P40fk?rel=0&playsinline=1" title="${T('Indizio per il prossimo brano', 'A clue for the next song')}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
         <p class="dim">${T('Il video si gira a dicembre, con un oggetto che non è nato per fare video. Secondo te qual è?', 'The video is shot in December, with an object never meant to shoot video. Which one do you think it is?')}</p>
         <div class="actions"><a class="btn" href="${L.ig}" ${ext}>${T('Segui il diario', 'Follow the diary')} &rarr;</a></div>
       </article>
@@ -517,11 +524,7 @@ ${zig('sage')}
 
 <section>
   <div class="wrap statements">
-    <p class="st-big">${T('Ascoltiamo gli altri. E anche noi stessi.', 'We listen to others. And to ourselves, too.')}</p>
-    <p class="st-small">${T('Chi si ferma per strada non paga un biglietto: sceglie di ascoltare.', 'Whoever stops on the street doesn\'t pay for a ticket: they choose to listen.')}</p>
-    <p class="st-big">${T('Scappare non è la soluzione. Ascoltarsi sì.', 'Running away is not the answer. Listening to yourself is.')}</p>
-    <p class="st-small">${T('L\'ascolto è l\'unico modo per cambiare davvero.', 'Listening is the only way to truly change.')}</p>
-    <blockquote class="pin compact" style="margin:44px auto 0">
+    <blockquote class="pin compact" style="margin:0 auto">
       <p class="quote-text">${T('«Credo davvero che l\'ascolto, verso gli altri e verso sé stessi, sia un atto d\'amore. A me ha salvato.»', '"I truly believe that listening, to others and to yourself, is an act of love. It saved me."')}</p>
       <p class="pull-by">Alessandro Falchi</p>
     </blockquote>
@@ -543,7 +546,7 @@ ${zig('sage')}
       <dl class="facts">
         <div><dt>${T('Da', 'From')}</dt><dd>Foligno/Bologna</dd></div>
         <div><dt>${T('Formazione', 'Line-up')}</dt><dd>One man band</dd></div>
-        <div><dt>${T('Genere', 'Genre')}</dt><dd>Indie / alt rock</dd></div>
+        <div><dt>${T('Genere', 'Genre')}</dt><dd>Indie, Alt Rock</dd></div>
       </dl>
     </div>
   </div>
@@ -577,16 +580,19 @@ ${zig('sage')}
     <h2>${T('Ogni oggetto ha avuto un\'altra vita', 'Every object had another life')}</h2>
     <p class="lead">${T('Non è nostalgia. Il suono che cercavo, in commercio, non c\'era: così ho preso oggetti nati per fare altro e li ho trasformati. Ognuno porta con sé un difetto, ed è proprio quel difetto a renderlo riconoscibile.', 'It isn\'t nostalgia. The sound I was looking for didn\'t exist in any shop, so I took objects made for something else and transformed them. Each one carries a flaw, and that flaw is exactly what makes it recognisable.')}</p>
     <div class="grid-4" style="margin-top:34px">
-      <div class="card">${ph(archive(137), T('Wii Balance Board aperta', 'Wii Balance Board opened up'))}
+      <div class="card">${car([
+        ['wii-1', T('Il logo Wii in rilievo sulla scocca della Balance Board', 'The embossed Wii logo on the Balance Board shell')],
+        ['wii-2', T('Il bordo della pedana con un jack, un pulsante rosso e un LED blu', 'The edge of the board with a jack, a red button and a blue LED')],
+        ['wii-3', T('Le due uscite jack sul bordo della pedana', 'The two jack outputs on the edge of the board')]])}
         <h3>${T('Era una pedana, oggi è la cassa', 'Was a balance board, now it\'s the kick drum')}</h3>
         <p class="dim">${T('Nata per fare sport e ballare. Ora ci salgo sopra mentre suono e tengo il tempo con i piedi.', 'Made for sport and dancing. Now I stand on it while I play, and I keep time with my feet.')}</p></div>
-      <div class="card">${ph(TAG_SHOT, T('Kazoo-synth in primo piano', 'Kazoo-synth close-up'))}
+      <div class="card">${car([['kazoo', T('Il kazoo montato su un porta-armonica, con microfono e cavo jack', 'The kazoo mounted on a harmonica holder, with a microphone and a jack cable')]])}
         <h3>${T('Era un giocattolo, oggi è un synth', 'Was a toy, now it\'s a synth')}</h3>
         <p class="dim">${T('Il più umile degli strumenti, collegato all\'elettronica giusta, diventa una linea di synth.', 'The humblest of instruments, wired to the right electronics, becomes a synth line.')}</p></div>
-      <div class="card">${ph(archive(143), T('La pedaliera', 'The pedalboard'))}
+      <div class="card">${car([['mixer', T('Il mixer Gigmix 4-1 Max con le uscite XLR left e right', 'The Gigmix 4-1 Max mixer with its left and right XLR outputs')]])}
         <h3>${T('Left / Right al fonico, è il mixer', 'Left / Right to the desk, it\'s the mixer')}</h3>
         <p class="dim">${T('Dentro c\'è un mixer: tutto quello che suono arriva al fonico su due soli canali.', 'There\'s a mixer inside: everything I play reaches the sound engineer on just two channels.')}</p></div>
-      <div class="card">${ph(TAG_SHOT, T('Game Boy Camera', 'Game Boy Camera'))}
+      <div class="card">${car([['gameboy-camera', T('La Game Boy Camera collegata a un portatile che mostra la schermata iniziale', 'The Game Boy Camera connected to a laptop showing its start screen')]])}
         <h3>${T('Era un gioco, oggi è una cinepresa', 'Was a game, now it\'s a film camera')}</h3>
         <p class="dim">${T('La fotocamera del Game Boy, uscita nel 1998. Con lei si gira il videoclip del prossimo singolo, un pixel alla volta.', 'The Game Boy\'s camera, released in 1998. The next single\'s video is being shot with it, one pixel at a time.')}</p></div>
     </div>
@@ -650,10 +656,10 @@ ${zig('rust')}
       <div class="actions"><a class="btn" href="${hrefTo('listening', '#chi')}">${T('La storia completa', 'The full story')} &rarr;</a></div>
     </div>
     <dl class="facts" style="grid-template-columns:1fr 1fr; margin:0">
-      <div><dt>${T('Genere', 'Genre')}</dt><dd>Indie / alt rock</dd></div>
+      <div><dt>${T('Genere', 'Genre')}</dt><dd>Indie, Alt Rock</dd></div>
       <div><dt>${T('Formazione', 'Line-up')}</dt><dd>${T('One man band (solo)', 'One man band (solo)')}</dd></div>
       <div><dt>${T('Base', 'Based in')}</dt><dd>${T('Bologna, Italia', 'Bologna, Italy')}</dd></div>
-      <div><dt>${T('Testi', 'Lyrics')}</dt><dd>${T('In inglese', 'In English')}</dd></div>
+      <div><dt>${T('Testi', 'Lyrics')}</dt><dd>${T('Inglese', 'English')}</dd></div>
       <div><dt>${T('Ultima uscita', 'Latest release')}</dt><dd>Marasma (2025)</dd></div>
       <div><dt>${T('In arrivo', 'Coming next')}</dt><dd>${T('Nuovo singolo e videoclip', 'New single and video')}</dd></div>
     </dl>
@@ -666,7 +672,7 @@ ${zig('sage')}
   <div class="wrap grid-2" style="align-items:start">
     <div>
       <span class="eyebrow">${T('Dal vivo', 'Live')}</span>
-      <h2>${T('Il live funziona', 'The live show works')}</h2>
+      <h2>${T('Live Principali', 'Main Live Shows')}</h2>
       <ul class="past">
 ${T([['10.12.26', 'Echo Sound, semifinali', 'Casinalbo (MO)'], ['10.2026', 'Woofstock', 'Udine'], ['09.2026', 'Scena Futura Contest', ''], ['2026', 'Cinema Bar Open Mic', 'Los Angeles'], ['03.2026', 'Strabismi Festival', ''], ['03.2026', 'SONDA, selezione per incontri con produttori', 'Modena'], ['08.2025', 'Busking in Normandia', 'Étretat']],
    [['10.12.26', 'Echo Sound, semi-finals', 'Casinalbo (MO)'], ['10.2026', 'Woofstock', 'Udine'], ['09.2026', 'Scena Futura Contest', ''], ['2026', 'Cinema Bar Open Mic', 'Los Angeles'], ['03.2026', 'Strabismi Festival', ''], ['03.2026', 'SONDA, selected for producer sessions', 'Modena'], ['08.2025', 'Busking in Normandy', 'Étretat']])
@@ -711,8 +717,8 @@ ${zig('sage')}
       <div class="spec"><div class="num">30 · 45 · 90</div><h3>${T('Set su misura', 'Sets to fit')}</h3><p class="dim">${T('Set da 30, 45 o 90 minuti, dal contest alla serata intera.', 'Sets of 30, 45 or 90 minutes, from a contest slot to a full evening.')}</p></div>
     </div>
     <div class="downloads">
-      <a class="btn" href="#" aria-disabled="true" title="${soon}">${T('Rider tecnico', 'Tech rider')} &darr; PDF</a>
-      <a class="btn" href="#" aria-disabled="true" title="${soon}">Stage plot &darr; PDF</a>
+      <a class="btn" href="${L.rider}" ${ext}>${T('Rider tecnico', 'Tech rider')} &darr; PDF</a>
+      <a class="btn" href="${L.rider}" ${ext}>Stage plot &darr; PDF</a>
       <a class="btn" href="${L.epk}" ${ext}>${T('EPK completo', 'Full EPK')} &darr; PDF</a>
     </div>
   </div>
@@ -730,7 +736,7 @@ ${zig('rust')}
       <a href="${up}assets/images/press/press-01.jpg" target="_blank" rel="noopener"><img class="photo r34" src="${up}assets/images/press/press-01.jpg" alt="${T('Live con luce blu', 'Live under a blue light')}" loading="lazy"></a>
       <a href="${up}assets/images/press/press-02.jpg" target="_blank" rel="noopener"><img class="photo r34" src="${up}assets/images/press/press-02.jpg" alt="${T('Busking tra i passanti', 'Busking among the passers-by')}" loading="lazy"></a>
     </div>
-    <div class="actions"><a class="btn" href="#" aria-disabled="true" title="${soon}">${T('Scarica tutte (.zip)', 'Download all (.zip)')} &darr;</a></div>
+    <div class="actions"><a class="btn" href="${up}assets/downloads/mocked-monkey-press-photos.zip" download>${T('Scarica tutte (.zip)', 'Download all (.zip)')} &darr;</a></div>
   </div>
 </section>
 
