@@ -644,7 +644,7 @@ ${zig('sage')}
     </div>
     <div>
       <span class="eyebrow">${T('Il live', 'The show')}</span>
-      <img class="photo r169" src="${up}assets/images/live-chitarra-armonica.jpg" alt="${T('Mocked Monkey dal vivo, seduto con la chitarra resofonica e l\'armonica nel porta-armonica', 'Mocked Monkey live, seated with a resonator guitar and a harmonica in its holder')}">
+      <video class="photo r169" controls playsinline preload="metadata" poster="${up}assets/images/live-chitarra-armonica.jpg" aria-label="${T('Mocked Monkey dal vivo, estratto di 46 secondi', 'Mocked Monkey live, a 46-second excerpt')}"><source src="${up}assets/video/live-mocked-monkey.mp4" type="video/mp4"></video>
     </div>
   </div>
 </section>
