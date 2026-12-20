@@ -642,9 +642,9 @@ ${zig('sage')}
         <li><a href="#contatti">${T('Contatti', 'Contact')}</a></li>
       </ul>
     </div>
-    <div>
+    <div style="text-align:center">
       <span class="eyebrow">${T('Il live', 'The show')}</span>
-      <video class="photo r169" controls playsinline preload="metadata" poster="${up}assets/images/live-chitarra-armonica.jpg" aria-label="${T('Mocked Monkey dal vivo, estratto di 46 secondi', 'Mocked Monkey live, a 46-second excerpt')}"><source src="${up}assets/video/live-mocked-monkey.mp4" type="video/mp4"></video>
+      <video class="vid-v" controls playsinline preload="metadata" aria-label="${T('Mocked Monkey dal vivo, estratto di 46 secondi', 'Mocked Monkey live, a 46-second excerpt')}"><source src="${up}assets/video/live-mocked-monkey.mp4#t=0.1" type="video/mp4"></video>
     </div>
   </div>
 </section>
