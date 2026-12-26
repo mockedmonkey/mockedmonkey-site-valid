@@ -272,16 +272,14 @@ ${zig('rust')}
     <p class="lead">${T('Ogni oggetto è qui per un motivo: il suono che cercavo, in commercio, non c\'era. Così me lo sono costruito.', 'Every object is here for a reason: the sound I was looking for didn\'t exist in any shop. So I built it.')}</p>
     <div class="grid-4" style="margin-top:34px">
       <div class="card">${car([
-        ['wii-1', T('Il logo Wii in rilievo sulla scocca della Balance Board', 'The embossed Wii logo on the Balance Board shell')],
-        ['wii-2', T('Il bordo della pedana con un jack, un pulsante rosso e un LED blu', 'The edge of the board with a jack, a red button and a blue LED')],
-        ['wii-3', T('Le due uscite jack sul bordo della pedana', 'The two jack outputs on the edge of the board')]])}
-        <h3>${T('Era una pedana', 'Was a balance board')}</h3><p class="dim">Wii Balance Board &rarr; ${T('cassa', 'kick drum')}</p></div>
+        ['wii-1', T('Il logo Wii in rilievo sulla scocca della Balance Board', 'The embossed Wii logo on the Balance Board shell')]])}
+        <h3>${T('Era una pedana', 'Was a balance board')}</h3><p class="dim">${T('La Wii Balance Board è diventata una batteria', 'The Wii Balance Board became a drum kit')}</p></div>
       <div class="card">${car([['kazoo', T('Il kazoo montato su un porta-armonica, con microfono e cavo jack', 'The kazoo mounted on a harmonica holder, with a microphone and a jack cable')]])}
-        <h3>${T('Era un giocattolo', 'Was a toy')}</h3><p class="dim">Kazoo &rarr; synth</p></div>
+        <h3>${T('Era un giocattolo', 'Was a toy')}</h3><p class="dim">${T('Il Kazoo è diventato un Synth', 'The kazoo became a synth')}</p></div>
       <div class="card">${car([['mixer', T('Il mixer Gigmix 4-1 Max con le uscite XLR left e right', 'The Gigmix 4-1 Max mixer with its left and right XLR outputs')]])}
-        <h3>${T('Left / Right al fonico', 'Left / Right to the desk')}</h3><p class="dim">${T('Pedaliera', 'Pedalboard')} &rarr; mixer</p></div>
+        <h3>${T('Left / Right al fonico', 'Left / Right to the desk')}</h3><p class="dim">${T('Un mixer in pedaliera', 'A mixer on a pedalboard')}</p></div>
       <div class="card">${car([['gameboy-camera', T('La Game Boy Camera collegata a un portatile che mostra la schermata iniziale', 'The Game Boy Camera connected to a laptop showing its start screen')]])}
-        <h3>${T('Era un gioco', 'Was a game')}</h3><p class="dim">Game Boy Camera &rarr; ${T('cinepresa', 'film camera')}</p></div>
+        <h3>${T('Era un gioco', 'Was a game')}</h3><p class="dim">${T('Una cinepresa 2bit', 'A 2-bit film camera')}</p></div>
     </div>
     <div class="actions"><a class="btn" href="${hrefTo('listening', '#officina')}">${T('Entra nell\'officina', 'Step into the workshop')} &rarr;</a></div>
   </div>
@@ -290,7 +288,7 @@ ${zig('rust')}
 <div class="band-rust">
   <div class="wrap">
     <p class="big">${T('Ascoltare è un atto d\'amore. Verso gli altri, e verso sé stessi.', 'Listening is an act of love. Towards others, and towards yourself.')}</p>
-    <p style="margin:24px auto 0; max-width:56ch">${T('Tutto è cominciato suonando per strada. Da lì viene l\'idea che tiene insieme canzoni, strumenti e concerti.', 'It all started busking. That\'s where the idea holding songs, instruments and shows together comes from.')}</p>
+    <p style="margin:24px auto 0; max-width:56ch">${T('Tutto è iniziato suonando in strada. Da lì vengono le idee che tengono insieme le canzoni, gli strumenti e le esibizioni.', 'It all started playing in the street. That\'s where the ideas that hold the songs, the instruments and the performances together come from.')}</p>
     <div class="actions"><a class="btn" href="${hrefTo('listening')}">${T('Leggi il manifesto', 'Read the manifesto')} &rarr;</a></div>
   </div>
 </div>
@@ -319,7 +317,7 @@ ${zig('rust')}
     <div>
       <span class="eyebrow">Live</span>
       <h1>${T('Dalla strada al palco', 'From the street to the stage')}</h1>
-      <p class="lead">${T('Un uomo solo: chitarra e kazoo in alto, il ritmo battuto sulla wii in basso. Ogni live racconta una storia dall\'inizio alla fine, anche quando c\'è tempo solo per due brani. E tra un brano e l\'altro, qualcosa succede sempre.', 'One man alone: guitar and kazoo up top, the beat stamped out on the Wii below. Every show tells a story from start to finish, even when there\'s only time for two songs. And between songs, something always happens.')}</p>
+      <p class="lead">${T('Una sola persona. Voce, chitarra, kazoo e cori suonati, amalgamati dal ritmo della Wii. Ogni live racconta una storia, anche quando c\'è tempo solo per due brani.', 'One person. Vocals, guitar, kazoo and backing vocals, all blended together by the rhythm of the Wii. Every show tells a story, even when there\'s only time for two songs.')}</p>
       <div class="actions">
         <a class="btn" href="#prossimi">${T('Prossimi appuntamenti', 'Coming up')} &darr;</a>
         <a class="btn" href="#storico">${T('Dove ha già suonato', 'Where he\'s played')} &darr;</a>
@@ -376,7 +374,7 @@ ${zig('rust')}
 <div class="band-rust center soft">
   <div class="wrap">
     <h2 class="big">${T('Vuoi Mocked Monkey sul tuo palco?', 'Want Mocked Monkey on your stage?')}</h2>
-    <p style="margin:20px auto 0; max-width:56ch">${T('Dal contest alla serata intera: il set si adatta alla tua programmazione e al tuo palco, anche il più piccolo.', 'From a contest slot to a full evening: the set fits your line-up and your stage, even the smallest one.')}</p>
+    <p style="margin:20px auto 0; max-width:56ch">${T('Il set si adatta a qualsiasi programmazione e a qualsiasi palco, anche il più piccolo, anche per strada.', 'The set fits any line-up and any stage, even the smallest one, even out in the street.')}</p>
     <div class="actions" style="justify-content:center"><a class="btn" href="${hrefTo('booking')}">Booking &amp; Press &rarr;</a></div>
   </div>
 </div>
@@ -432,7 +430,7 @@ ${zig('sage')}
     <div>
       <span class="eyebrow">${T('Il gioco · Gratis, nel browser', 'The game · Free, in your browser')}</span>
       <h2>Immovable: the game</h2>
-      <p class="lead">${T('Immovable è un brano di Marasma. È anche un gioco in stile Guitar Hero: le note scendono, tu le prendi a tempo. Il modo più divertente per ascoltare una canzone fino in fondo.', 'Immovable is a song from Marasma. It\'s also a Guitar Hero-style game: the notes fall, you hit them on the beat. The most fun way to listen to a song all the way through.')}</p>
+      <p class="lead">${T('Immovable è un brano dell\'album Marasma. È diventato anche un gioco in stile Guitar Hero. Le note scendono, e devono essere prese a tempo. Il modo più divertente per ascoltare una canzone fino in fondo, o per lanciare via il telefono.', 'Immovable is a song from the album Marasma. It has also become a Guitar Hero-style game. The notes fall, and they have to be hit on the beat. The most fun way to listen to a song all the way through, or to throw your phone across the room.')}</p>
       <ol class="steps">
         <li>${T('Apri il gioco: si avvia nel browser, senza scaricare nulla.', 'Open the game: it runs in your browser, nothing to download.')}</li>
         <li>${T('Prendi le note a tempo, mentre scendono sulla musica.', 'Hit the notes on time as they fall with the music.')}</li>
@@ -455,8 +453,8 @@ ${zig('rust')}
       <div>
         <span class="eyebrow">${T('Concept album, 2025', 'Concept album, 2025')}</span>
         <h2>Marasma</h2>
-        <p class="dim">${T('Un disco sulla mancanza, sulla fuga e sull\'ascolto: degli altri e di sé.', 'A record about absence, escape and listening: to others, and to yourself.')}</p>
-        <p class="dim">${T('Il protagonista scappa da tutti e da tutto, senza ascoltare nessuno, nemmeno le voci nella sua testa, che si fanno sempre più forti. La fuga lo porta vicino all\'autodistruzione. Solo alla fine capisce che scappare non è la soluzione e sceglie di ascoltarsi.', 'The protagonist runs from everyone and everything, listening to no one, not even the voices in his head, which grow louder as the story unfolds. The escape pushes him close to self-destruction. Only at the end does he understand that running was never the answer, and he chooses to listen to himself.')}</p>
+        <p class="dim">${T('Un disco sulla mancanza, sulla fuga e sull\'ascolto, degli altri e di sé stessi.', 'A record about absence, escape and listening, to others and to yourselves.')}</p>
+        <p class="dim">${T('Il protagonista scappa da tutti e da tutto, senza ascoltare nessuno, nemmeno le voci nella sua testa, che si fanno sempre più forti. La fuga lo porta vicino all\'autodistruzione. Solo alla fine capisce che scappare non è la soluzione e sceglie finalmente di ascoltarsi.', 'The protagonist runs from everyone and everything, listening to no one, not even the voices in his head, which grow louder as the story unfolds. The escape pushes him close to self-destruction. Only at the end does he understand that running was never the answer, and he finally chooses to listen to himself.')}</p>
         <p class="credits">${T('Scritto e pre-prodotto da Alessandro Falchi · Prodotto da Davide Fasulo · Testi rivisti da Robert Lincoln Hackett · Grafica di Alessandro Burelli · Uscito il 3 giugno 2025', 'Written and pre-produced by Alessandro Falchi · Produced by Davide Fasulo · Lyrics reviewed by Robert Lincoln Hackett · Artwork by Alessandro Burelli · Released 3 June 2025')}</p>
       </div>
       <img class="cover" src="${up}assets/images/marasma-cover.jpg" alt="${T('Copertina di Marasma', 'Marasma album cover')}" loading="lazy">
@@ -505,7 +503,7 @@ ${zig('sage')}
 
 <div class="band-rust center">
   <div class="wrap">
-    <p class="big">${T('Ogni canzone nasce da un gesto semplice: fermarsi ad ascoltare.', 'Every song starts from a simple gesture: stopping to listen.')}</p>
+    <p class="big">${T('Ogni canzone nasce dalla volontà di creare qualcosa che mi piacerebbe ascoltare, ma che ancora non esiste.', 'Every song starts from the wish to create something I would love to listen to, but that doesn\'t exist yet.')}</p>
     <div class="actions" style="justify-content:center"><a class="btn" href="${hrefTo('listening')}">${T('Leggi il manifesto', 'Read the manifesto')} &rarr;</a></div>
   </div>
 </div>
